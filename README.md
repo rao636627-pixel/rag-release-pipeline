@@ -24,3 +24,16 @@ install Ollama, run `ollama pull llama3.2:1b`, then add `--llm ollama`.
     mutmut run
     mutmut results
 
+
+![ci](https://github.com/rao636627-pixel/rag-release-pipeline/actions/workflows/ci.yml/badge.svg)
+
+## Release
+
+1. Merge a pull request into `main`.
+2. `cd` tests, builds and pushes `ghcr.io/rao636627-pixel/rag-release-pipeline:<commit SHA>`.
+3. The staging job runs the smoke test.
+4. Open the run, choose **Review deployments** and approve `production`.
+
+## Rollback
+
+Actions → rollback → Run workflow → enter the full SHA of an earlier release → approve.
