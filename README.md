@@ -1,4 +1,5 @@
 # RAG course-notes bot and release pipeline
+![ci](https://github.com/rao636627-pixel/rag-release-pipeline/actions/workflows/ci.yml/badge.svg)
 
 Answers questions from the text files in `docs/` using retrieval-augmented generation.
 No RAG framework, paid service or API key is used.
@@ -25,7 +26,6 @@ install Ollama, run `ollama pull llama3.2:1b`, then add `--llm ollama`.
     mutmut results
 
 
-![ci](https://github.com/rao636627-pixel/rag-release-pipeline/actions/workflows/ci.yml/badge.svg)
 
 ## Release
 
