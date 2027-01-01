@@ -1,0 +1,16 @@
+size=200 overlap=40 min_score=0.3 chunks=31 hit@3=9/12 top1=9/12 refused=3/3
+   missed: Why copy the requirements file before the source code in a Dockerfile?
+   missed: What is a smoke test?
+   missed: What happens during a rollback?
+size=200 overlap=40 min_score=0.15 chunks=31 hit@3=11/12 top1=11/12 refused=3/3
+   missed: What happens during a rollback?
+size=500 overlap=100 min_score=0.3 chunks=11 hit@3=5/12 top1=5/12 refused=3/3
+   missed: Which command creates a new commit that reverses an earlier one?
+   missed: What does the staging area let you choose?
+   missed: How should a reviewer write a good review comment?
+   missed: Why copy the requirements file before the source code in a Dockerfile?
+   missed: What is a smoke test?
+   missed: How is the hit rate at 3 defined?
+   missed: What happens during a rollback?
+size=500 overlap=100 min_score=0.15 chunks=11 hit@3=11/12 top1=11/12 refused=3/3
+   missed: What happens during a rollback?

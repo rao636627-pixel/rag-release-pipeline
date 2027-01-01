@@ -1,0 +1,1 @@
+Continuous delivery packages every tested change so that it can be released at any time. A staging environment resembles production and is used for a smoke test, which is a quick check that the main function works. A production deployment can require manual approval from a reviewer. A rollback redeploys a previous image tag when a release is faulty.

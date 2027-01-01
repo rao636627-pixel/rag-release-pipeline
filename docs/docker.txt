@@ -1,0 +1,1 @@
+Docker packages an application with its dependencies into an image. A container is a running instance of an image. A Dockerfile lists the steps to build the image, and each instruction creates a cached layer. Copying the requirements file before the source code lets Docker reuse the dependency layer. Running the container as a non-root user reduces the damage an attacker can do.

@@ -1,0 +1,1 @@
+Scrum organises work into short iterations called sprints, usually two weeks long. The product owner orders the backlog, the developers build the increment and the scrum master removes obstacles. The daily stand-up lasts fifteen minutes. A retrospective at the end of each sprint looks for ways to improve the team process.

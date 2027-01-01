@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Which command creates a new commit that reverses an earlier one?",
+    "source": "git_undo.txt"
+  },
+  {
+    "question": "What does the staging area let you choose?",
+    "source": "git_basics.txt"
+  },
+  {
+    "question": "How should a reviewer write a good review comment?",
+    "source": "code_review.txt"
+  },
+  {
+    "question": "What is boundary value analysis?",
+    "source": "unit_testing.txt"
+  },
+  {
+    "question": "When does a mutant survive?",
+    "source": "mutation_testing.txt"
+  },
+  {
+    "question": "Why copy the requirements file before the source code in a Dockerfile?",
+    "source": "docker.txt"
+  },
+  {
+    "question": "Where are GitHub Actions workflow files stored?",
+    "source": "ci_pipelines.txt"
+  },
+  {
+    "question": "What is a smoke test?",
+    "source": "deployment.txt"
+  },
+  {
+    "question": "Why pin third-party actions to a commit SHA?",
+    "source": "security.txt"
+  },
+  {
+    "question": "How is the hit rate at 3 defined?",
+    "source": "rag.txt"
+  },
+  {
+    "question": "How long is a sprint in Scrum?",
+    "source": "agile.txt"
+  },
+  {
+    "question": "What happens during a rollback?",
+    "source": "deployment.txt"
+  },
+  {
+    "question": "What is the boiling point of liquid nitrogen?",
+    "source": null
+  },
+  {
+    "question": "Who won the football world cup?",
+    "source": null
+  },
+  {
+    "question": "How do I bake a chocolate cake?",
+    "source": null
+  }
+]

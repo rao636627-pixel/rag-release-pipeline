@@ -1,0 +1,1 @@
+A unit test checks one small piece of behaviour in isolation. Good tests are fast, repeatable and independent of each other. A fake or stub replaces a slow dependency such as a network service or a language model. Boundary value analysis tests the edges of valid input, for example zero, one and the maximum. Arrange, act and assert is a common layout for a test.
