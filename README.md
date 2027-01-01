@@ -37,3 +37,7 @@ install Ollama, run `ollama pull llama3.2:1b`, then add `--llm ollama`.
 ## Rollback
 
 Actions → rollback → Run workflow → enter the full SHA of an earlier release → approve.
+
+## Example
+
+    python -m rag.app "What is Docker?"
