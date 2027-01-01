@@ -26,5 +26,7 @@ The checks below were run by the AI while preparing the files.
 - Wrong: mutation testing showed 110 survivors.
 - Changed: added stronger tests.
 
-## My own entries
-(Add the failures and fixes you meet while running the pipeline.)
+## 6. Coverage report lost on failure (found by my classmate)
+- AI gave: a ci.yml whose upload step was skipped when tests failed.
+- Wrong: the coverage report was missing exactly when it was useful, and the AI review did not mention it.
+- Changed: added `if: ${{ !cancelled() }}` in commit 191e429.
