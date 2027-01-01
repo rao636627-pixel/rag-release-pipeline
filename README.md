@@ -1,4 +1,4 @@
-# RAG bot release pipeline
+# RAG course-notes bot and release pipeline
 
 Answers questions from the text files in `docs/` using retrieval-augmented generation.
 No RAG framework, paid service or API key is used.
